@@ -4,7 +4,7 @@
 
 ![Demo analysis charts](assets/analysis_overview.png)
 
-> **DATA INTEGRITY:** The committed notebook's visible example outputs and preview use explicitly **SYNTHETIC DEMO** data. To obtain real-world results, download the original *dunnhumby — The Complete Journey* data and switch the notebook mode from `demo` to `real`. The raw data are **not bundled** or redistributed. This dataset is grocery **retail** (not a web shop) and web traffic, CAC, gross margin and ROI cannot be directly observed.
+> **DATA INTEGRITY:** The committed notebook's visible example outputs and preview use explicitly **SYNTHETIC DEMO** data. To obtain real-world results, download the original *dunnhumby - The Complete Journey* data and switch the notebook mode from `demo` to `real`. The raw data are **not bundled** or redistributed. This dataset is grocery **retail** (not a web shop) and web traffic, CAC, gross margin and ROI cannot be directly observed.
 
 ## Executive summary
 
