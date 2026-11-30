@@ -1,5 +1,11 @@
 # Retail Customer Intelligence
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://retail-customer-intelligence-123.streamlit.app/)
+
+**Live Dashboard:** [Explore the interactive demo](https://retail-customer-intelligence-123.streamlit.app/)
+
+The public dashboard uses synthetic demonstration data due to dataset redistribution restrictions. The notebook and reported analytical findings are based on the original dunnhumby dataset.
+
 **Retail analytics portfolio project** | Python · SQL · Pandas · JupyterLab · Scikit-learn · Streamlit
 
 An end-to-end customer analytics case study using dunnhumby — The Complete Journey to support CRM, customer retention and campaign evaluation in grocery retail.
