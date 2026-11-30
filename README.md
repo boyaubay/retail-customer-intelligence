@@ -2,7 +2,7 @@
 
 **A reproducible JupyterLab portfolio project** · SQL + pandas + EDA + RFM + cohort retention + hypothesis tests + LinearRegression + interactive Streamlit dashboard.
 
-![Demo analysis charts](assets/analysis_overview.png)
+![Retail analytics — original dunnhumby data](assets/analysis_overview.png)
 
 > **DATA INTEGRITY:** This analysis was executed on the original dunnhumby — The Complete Journey dataset, covering 2,500 households and approximately 2.6 million transaction records. Raw data are not redistributed in this repository. The source represents grocery retail transactions rather than website traffic. Actual CAC, gross margin, marketing ROI and causal campaign uplift cannot be directly measured.
 
