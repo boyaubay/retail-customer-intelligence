@@ -1,0 +1,1 @@
+`data/demo/` is generated automatically (clearly synthetic). `data/raw/` holds independently downloaded dunnhumby files. Both are ignored by Git. See root README for detailed acquisition instructions.
