@@ -4,7 +4,7 @@
 
 ![Demo analysis charts](assets/analysis_overview.png)
 
-> **DATA INTEGRITY:** The committed notebook's visible example outputs and preview use explicitly **SYNTHETIC DEMO** data. To obtain real-world results, download the original *dunnhumby - The Complete Journey* data and switch the notebook mode from `demo` to `real`. The raw data are **not bundled** or redistributed. This dataset is grocery **retail** (not a web shop) and web traffic, CAC, gross margin and ROI cannot be directly observed.
+> **DATA INTEGRITY:** This analysis was executed on the original dunnhumby — The Complete Journey dataset, covering 2,500 households and approximately 2.6 million transaction records. Raw data are not redistributed in this repository. The source represents grocery retail transactions rather than website traffic. Actual CAC, gross margin, marketing ROI and causal campaign uplift cannot be directly measured.
 
 ## Executive summary
 
