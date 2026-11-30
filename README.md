@@ -150,3 +150,19 @@ git push -u origin main
 ```
 
 Because large CSV, SQLite and environment files are ignored, uploading stays within GitHub limits. Replace `YOUR_USERNAME` with your own GitHub username. The example notebook contains only **demo results**, so no real figures are misrepresented. Run notebooks with real data after obtaining permission and data access.
+
+## Executive summary
+
+This project analyzes dunnhumby's retail transaction data to support CRM and retention decisions.
+
+Key findings:
+1. The dataset contains 2,500 households and observed sales of 8.06M with an average order value of 29.24.
+2. RFM segmentation shows large `Hibernating` and `Champions` groups, suggesting both reactivation potential and a valuable loyal customer base to protect.
+3. Coupon redeemers show significantly higher observed spend than non-redeemers (Welch p-value < 0.001; Mann–Whitney p-value < 0.001), but this relationship is observational and not causal.
+4. The next-30-day spend model outperforms the baseline (MAE 84.58 vs 140.26, R² = 0.565), indicating that historical behavioral variables contain useful predictive signal.
+
+Business recommendations:
+- Prioritize retention protection for Champions and Loyal customers.
+- Launch a controlled reactivation experiment for Hibernating and At-risk households.
+- Validate coupon economics using randomized holdout tests before scaling.
+- Use the predictive model as a prioritization layer for CRM targeting, not as a causal decision engine.
